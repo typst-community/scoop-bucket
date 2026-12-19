@@ -13,6 +13,7 @@ This bucket contains various unofficial [Typst](https://typst.app/) tools, and [
   - [typstyle](https://typstyle-rs.github.io/typstyle/), a code formatter
   - [katvan](https://katvan.app), an editor with a bias for right-to-left editing
   - [tyx](https://tyx-editor.com), a LyX-like editor
+  - [Texpile](https://texpile.com), an editor with visual and source editing
 
 - **Conversion and generation**
 
